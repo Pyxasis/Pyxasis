@@ -8,7 +8,9 @@
 
 ## Hey, I'm Nobody
 
-I build SCP: Secret Laboratory plugins, roleplay systems, and small tools. I like projects that are simple to install and easy to configure.
+I build SCP: Secret Laboratory plugins, roleplay systems, and small tools.
+
+I also make MER maps and FiveM scripts.
 
 <div align="center">
 
