@@ -1,9 +1,5 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="Nobody - C#, Lua and PowerShell developer" />
-
-  <br />
-
-  <img src="https://komarev.com/ghpvc/?username=Pyxasis&style=flat-square&color=8b00ff&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
 ## Hey, I'm Nobody
