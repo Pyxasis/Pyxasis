@@ -12,6 +12,8 @@ I build SCP: Secret Laboratory plugins, roleplay systems, and small tools.
 
 I also make MER maps and FiveM scripts.
 
+I'm 19, from Finland, and I smoke weed.
+
 <div align="center">
 
 ### Languages & Core Technologies
