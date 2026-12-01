@@ -30,6 +30,7 @@ I'm 19, from Finland, and I smoke weed.
 
 - [N-Documents](https://github.com/Pyxasis/N-Documents) — physical character files, RP documents, and an SCP archive for EXILED servers.
 - [N-Vacuum](https://github.com/Pyxasis/N-vacuum) — a lightweight janitor vacuum item for SCP:SL roleplay.
+- [N-Names](https://github.com/Pyxasis/N-names) — customizable RP names and player info with admin moderation for EXILED servers.
 - [N-Presence](https://github.com/Pyxasis/N-Presence) — a small Windows Discord Rich Presence tray app.
 
 <div align="center">
